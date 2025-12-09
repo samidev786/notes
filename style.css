@@ -1,0 +1,92 @@
+/* ---------- General Body Styling ---------- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f2f5;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* ---------- Create Button ---------- */
+#createBtn,#clearAllBtn {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+    margin-bottom: 30px;
+}
+
+#createBtn:hover {
+    background-color: #45a049;
+}
+
+/* ---------- Notes Container ---------- */
+#notesDiv {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 100%;
+    max-width: 900px;
+}
+
+/* ---------- Individual Note Styling ---------- */
+#notesDiv div {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    width: 250px;
+    position: relative;
+}
+
+/* ---------- Textarea Styling ---------- */
+#notesDiv textarea {
+    resize: none;
+    width: 90%;
+    height: 150px;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 10px;
+}
+
+/* ---------- Delete Button Styling ---------- */
+#notesDiv button {
+    background-color: #f44336;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+#notesDiv button:hover {
+    background-color: #d32f2f;
+}
+
+/* ---------- Responsive ---------- */
+@media screen and (max-width: 600px) {
+    #notesDiv {
+        justify-content: center;
+    }
+    #notesDiv div {
+        width: 90%;
+    }
+}
